@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: stratone-flask
+    env: python
+    plan: free
+    buildCommand: ""
+    startCommand: "python main.py"
+    region: singapore
+    branch: main
+    repo: https://github.com/stratoneapp-netizen/stratone-flask
